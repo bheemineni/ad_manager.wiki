@@ -16,6 +16,9 @@ If an error is encountered, the ad server returns an appropriate response and in
 
 A partner should be able to get their ad data by sending a GET request to the ad server at http://<host>/ad_manager/ad/<partner_id>.  Response can be delivered as a JSON object representing the active ad.
 
+## Instructions to run the application:
 
+Clone the code to your local workspace. Build with maven and deploy in local server, for example Tomcat.
+Point the browser to http://<host>/ad_manager/ad_content.jsp (Example: http://localhost:8080/ad_manager/ad_content.jsp)
 
 
