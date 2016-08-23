@@ -33,3 +33,19 @@ Don't forget to add these headers:
 Accept: application/json
 Content-type: application/json
 
+(1) Create a new ad
+POST: http://localhost:8080/ad_manager/ad
+{
+"partner_id":"ABC",
+"duration":25,
+"ad_content":"Try our product!"
+}
+
+(2) Retrieve all existing ads
+GET: http://localhost:8080/ad_manager/ad
+
+(3) Retrieve one ad
+GET: http://localhost:8080/ad_manager/ad/{partner_id}
+
+(4) Delete an existing ad
+DELETE: http://localhost:8080/ad_manager/ad/{partner_id}
