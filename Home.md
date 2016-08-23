@@ -27,6 +27,8 @@ Initially you can see 0 ads. So, create a new ads by submitting values for partn
 
 You can also search for an existing ad or delete an ad by using this page.
 
+### Integration Testing
+
 There is an alternate way to test this using a soapUI or any browser app, for example Advanced Rest Client or Postman in Chrome browser. 
 
 Don't forget to add these headers:
