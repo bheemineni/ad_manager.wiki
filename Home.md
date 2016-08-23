@@ -19,11 +19,17 @@ A partner should be able to get their ad data by sending a GET request to the ad
 ## Instructions to run the application:
 
 Clone the code to your local workspace. Build with maven and deploy in local server, for example Tomcat.
-Point the browser to http://<host>/ad_manager/ad_content.jsp (Example: http://localhost:8080/ad_manager/ad_content.jsp)
+Point the browser to: http://localhost:8080/ad_manager/ad_content.jsp
 
-Initially you can see 0 ads. So, create a new ad by submitting values for partner_id, duration, and ad content. Add as many ads as required. 
+Initially you can see 0 ads. So, create a new ads by submitting values for partner_id, duration, and ad content. Add as many ads as required. 
 
 **Note**: Please referesh the page to display newly added ads. This issue will be fixed in the next version.
 
+You can also search for an existing ad or delete an ad by using this page.
 
+There is an alternate way to test this using a soapUI or any browser app, for example Advanced Rest Client or Postman in Chrome browser. 
+
+Don't forget to add these headers:
+Accept: application/json
+Content-type: application/json
 
