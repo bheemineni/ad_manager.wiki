@@ -32,22 +32,22 @@ You can also search for an existing ad or delete an ad by using this page.
 There is an alternate way to test this using a soapUI or any browser app, for example Advanced Rest Client or Postman in Chrome browser. 
 
 Don't forget to add these headers:
-`Accept: application/json`
-`Content-type: application/json`
+* Accept: application/json
+* Content-type: application/json
 
 (1) Create a new ad
-`POST: http://localhost:8080/ad_manager/ad`
-`{`
-`"partner_id":"ABC",`
-`"duration":25,`
-`"ad_content":"Try our product!"`
-`}`
+> POST: http://localhost:8080/ad_manager/ad
+> {
+> "partner_id":"ABC",
+> "duration":25,
+> "ad_content":"Try our product!"
+> }
 
 (2) Retrieve all existing ads
-`GET: http://localhost:8080/ad_manager/ad`
+> GET: http://localhost:8080/ad_manager/ad
 
 (3) Retrieve one ad
-`GET: http://localhost:8080/ad_manager/ad/{partner_id}`
+> GET: http://localhost:8080/ad_manager/ad/{partner_id}
 
 (4) Delete an existing ad
-`DELETE: http://localhost:8080/ad_manager/ad/{partner_id}`
+> DELETE: http://localhost:8080/ad_manager/ad/{partner_id}
